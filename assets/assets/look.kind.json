@@ -1,0 +1,102 @@
+{
+  "version": 2,
+  "note": "空・光・霞・色・ブルーム。高さごとの空の色と霞、光の向きと強さを変えると、段ごとの時間帯と奥行きの見え方が変わる。",
+  "dawn": {
+    "zenith": "#8cc3b4",
+    "horizon": "#cfe8dc",
+    "ground": "#93b7a6",
+    "sun": "#fff4dc",
+    "sunIntensity": 1.3,
+    "sunElevation": 24.0,
+    "sunAzimuth": 30.0,
+    "ambient": "#9fbfb2",
+    "fogNear": 40.0,
+    "fogFar": 520.0
+  },
+  "dusk": {
+    "zenith": "#2c2f6e",
+    "horizon": "#ff9a4d",
+    "ground": "#6a5a78",
+    "sun": "#ffb070",
+    "sunIntensity": 1.55,
+    "sunElevation": 7.0,
+    "sunAzimuth": 24.0,
+    "ambient": "#9283b3",
+    "fogNear": 50.0,
+    "fogFar": 560.0
+  },
+  "high": {
+    "zenith": "#070a24",
+    "horizon": "#6d5aa8",
+    "ground": "#3a3d6e",
+    "sun": "#fff4e8",
+    "sunIntensity": 1.6,
+    "sunElevation": 12.0,
+    "sunAzimuth": 24.0,
+    "ambient": "#8a86b8",
+    "fogNear": 300.0,
+    "fogFar": 4000.0
+  },
+  "skyByHeight": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      45.0,
+      0.05
+    ],
+    [
+      160.0,
+      0.65
+    ],
+    [
+      330.0,
+      1.15
+    ],
+    [
+      560.0,
+      1.6
+    ],
+    [
+      1200.0,
+      2.0
+    ]
+  ],
+  "fogLift": 260.0,
+  "rockDark": "#6e5f74",
+  "rockLight": "#d8b496",
+  "snow": "#f4f1ff",
+  "moss": "#5d8a4a",
+  "cloudLit": "#fff6ec",
+  "cloudShade": "#b8b4d6",
+  "landLow": "#3f6b45",
+  "landHigh": "#7d7a64",
+  "water": "#3d6f9a",
+  "birdBody": "#f7f4ee",
+  "birdWing": "#e9e4dc",
+  "birdTip": "#2b2a33",
+  "birdBeak": "#f2a83a",
+  "leaf": "#6fb04a",
+  "petalA": "#ff8fb1",
+  "petalB": "#ffd25a",
+  "petalC": "#b9a4ff",
+  "bark": "#6b4a36",
+  "foliage": "#3f8a4f",
+  "soil": "#5a4636",
+  "cap": "#e2563f",
+  "streak": "#ffffff",
+  "hemisphere": 0.6,
+  "sunGlow": 7.0,
+  "bloomThreshold": 0.85,
+  "bloomStrength": 0.75,
+  "bloomSize": 0.05,
+  "exposure": 0.0,
+  "vignette": 0.28,
+  "saturation": 1.12,
+  "birdFill": 3.4,
+  "birdFillRange": 14.0,
+  "nearHide": 2.5,
+  "nearHideSky": 7.0,
+  "rockLift": 1.7
+}

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "note": "タイトル画面。段 1 の最初の茎のまわりをカメラがゆっくり回る（orbitDegPerSec・orbitRadius・orbitHeight・lookHeight は m・最初の茎の真ん中から）。ロゴ（logoText・logoY は画面の上からの px・logoSize は字の大きさ・bobPx は上下の揺れ）。押せの合図の光（pulseY・pulseHz）。隅のアイコン（iconSize・iconMargin px）。",
+  "logoText": "Fly! Fly! Fly!",
+  "logoY": 250.0,
+  "logoSize": 96.0,
+  "bobPx": 10.0,
+  "bobHz": 0.35,
+  "orbitDegPerSec": 7.0,
+  "orbitRadius": 1.35,
+  "orbitHeight": 0.8,
+  "lookHeight": 0.18,
+  "orbitSpringHz": 0.6,
+  "pulseY": 1060.0,
+  "pulseHz": 0.9,
+  "iconSize": 64.0,
+  "iconMargin": 28.0,
+  "startFadeSec": 0.6
+}

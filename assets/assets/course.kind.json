@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "note": "段 3（鳥）の飛ぶ道。route の数値（門の数・間・左右の振れ・上がる高さ・高さの帯ごとの門の種類・浮島・雲・峰の列・雲の層・雪の山・山頂・seed）から門と物を作る。gates・items・rows・layers は手で足す物（x は道の真ん中からのずれ。大きさは鳥の翼の幅 birdSpan の何倍か）。門はくぐると点が入るだけで、外しても止まらない。",
+  "birdSpan": 2.0,
+  "groundY": -70.0,
+  "startY": 16.0,
+  "layers": [
+    {
+      "fromZ": 15.0,
+      "toZ": 85.0,
+      "top": 10.0,
+      "width": 80.0
+    }
+  ],
+  "rows": [],
+  "gates": [],
+  "endZ": 0.0,
+  "items": [],
+  "route": {
+    "seed": 3,
+    "gates": 46,
+    "spacingMin": 72.0,
+    "spacingMax": 104.0,
+    "swingX": 16.0,
+    "jitterX": 9.0,
+    "climbTo": 470.0,
+    "jitterY": 6.0,
+    "sizeMin": 5.5,
+    "sizeMax": 7.5,
+    "lowUntil": 0.3,
+    "highFrom": 0.68,
+    "isletChance": 0.55,
+    "cloudsPerGate": 2,
+    "rowSpacing": 24.0,
+    "rowGap": 9.0,
+    "rowSizeMin": 4.0,
+    "rowSizeMax": 7.0,
+    "rowRiseMin": 12.0,
+    "rowRiseMax": 40.0,
+    "layerEvery": 3,
+    "layerBelow": 10.0,
+    "layerWidth": 70.0,
+    "layerLength": 120.0,
+    "mountainsPerGate": 2,
+    "mountainSizeMin": 40.0,
+    "mountainSizeMax": 70.0,
+    "mountainRiseMin": -20.0,
+    "mountainRiseMax": 30.0,
+    "summitRise": 25.0,
+    "summitSize": 70.0,
+    "endAfter": 260.0
+  }
+}

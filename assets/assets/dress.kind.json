@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "note": "段 2〜4 の小物。forest = 猿の森（幹と枝から垂れて揺れるツタ・幹の苔・枝のラン・遠くの木の枝・舞い落ちる葉）。air = 鳥の空（遠くを横切る群れ・漂う綿毛・風の筋の強さ）。cosmos = 宇宙（ちりの筋・またたく星）。どれも主役より目立たない大きさと明るさにする。",
+  "forest": {
+    "vinesPerTrunk": 4,
+    "vineMin": 4.0,
+    "vineMax": 9.0,
+    "vineRadius": 0.06,
+    "swayDeg": 4.0,
+    "swayHz": 0.25,
+    "moss": 10,
+    "mossMin": 0.5,
+    "mossMax": 1.0,
+    "orchids": 0.5,
+    "orchidScale": 0.45,
+    "branches": 2,
+    "branchScale": 0.9,
+    "leaves": 30,
+    "leafSize": 0.3,
+    "leafFall": 0.6,
+    "leafSpin": 1.2,
+    "seed": 3
+  },
+  "air": {
+    "flocks": 3,
+    "flockBirds": 7,
+    "flockSize": 1.2,
+    "flockDistance": 140.0,
+    "flockSpeed": 9.0,
+    "fluff": 30,
+    "fluffSize": 0.06,
+    "fluffDrift": 0.4,
+    "streakBase": 0.25,
+    "streakGain": 1.0
+  },
+  "cosmos": {
+    "dust": 120,
+    "dustLength": 6.0,
+    "dustBase": 0.25,
+    "dustBurst": 1.0,
+    "stars": 160,
+    "starSize": 0.0025,
+    "twinkleHz": 1.3
+  }
+}

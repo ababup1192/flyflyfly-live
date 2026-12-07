@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "note": "段 1・2 のジャングルの遠景。image = 霧の森の正距円筒の絵（光を受けない球に貼る・明るさ・彩度・霞の色を混ぜる割合 fogMix・向き yaw 度）。段 3 で世界の高さが fadeFrom〜fadeTo m を上がる間に空の色へ溶ける。bug・monkey = 道のまわりの輪から distance m 外に並べる木の影の層（本数・高さ・太さ・形・seed。遠い層ほど霞に溶ける・カメラが動くと層ごとにずれる）。ground = 森の床の絵（tile m で 1 枚を繰り返し、detailScale の大きさでもう 1 枚重ね、頂点の色のむら mottle）。bugFloor・monkeyFloor = 段ごとの床の広さ（足場の輪から margin m）と散らす小物（数・形・倍率・足場から空ける clear m・seed）。mote* = カメラのまわりに漂う花粉の粒。",
+  "image": "assets/jungle/sky_jungle_b.jpg",
+  "brightness": 1.0,
+  "saturation": 0.9,
+  "fogMix": 0.2,
+  "yaw": 0.0,
+  "lift": 0.16,
+  "fadeFrom": 60.0,
+  "fadeTo": 240.0,
+  "bug": [
+    {
+      "distance": 1.2,
+      "count": 22,
+      "heightMin": 2.0,
+      "heightMax": 4.0,
+      "width": 0.5,
+      "models": [
+        "course:giant_stem",
+        "course:giant_stem",
+        "Plant_1_Big",
+        "Fern_1"
+      ],
+      "seed": 1
+    },
+    {
+      "distance": 3.5,
+      "count": 30,
+      "heightMin": 3.0,
+      "heightMax": 6.0,
+      "width": 0.7,
+      "models": [
+        "course:giant_stem",
+        "course:giant_stem",
+        "Plant_1_Big",
+        "Fern_1"
+      ],
+      "seed": 2
+    },
+    {
+      "distance": 7.0,
+      "count": 34,
+      "heightMin": 4.0,
+      "heightMax": 8.0,
+      "width": 0.9,
+      "models": [
+        "course:giant_stem",
+        "course:giant_stem",
+        "Plant_1_Big",
+        "Fern_1"
+      ],
+      "seed": 3
+    }
+  ],
+  "monkey": [
+    {
+      "distance": 15.0,
+      "count": 20,
+      "heightMin": 35.0,
+      "heightMax": 60.0,
+      "width": 5.0,
+      "models": [
+        "course:giant_trunk",
+        "CommonTree_3",
+        "course:giant_trunk",
+        "Pine_2"
+      ],
+      "seed": 4
+    },
+    {
+      "distance": 45.0,
+      "count": 26,
+      "heightMin": 45.0,
+      "heightMax": 80.0,
+      "width": 7.0,
+      "models": [
+        "course:giant_trunk",
+        "CommonTree_3",
+        "course:giant_trunk",
+        "Pine_2"
+      ],
+      "seed": 5
+    },
+    {
+      "distance": 90.0,
+      "count": 30,
+      "heightMin": 60.0,
+      "heightMax": 100.0,
+      "width": 9.0,
+      "models": [
+        "course:giant_trunk",
+        "CommonTree_3",
+        "course:giant_trunk",
+        "Pine_2"
+      ],
+      "seed": 6
+    }
+  ],
+  "ground": "assets/jungle/ground_jungle_a.jpg",
+  "groundBrightness": 1.3,
+  "groundTint": "#e6ffeb",
+  "detailScale": 0.27,
+  "detail": 0.35,
+  "mottle": 0.25,
+  "bugFloor": {
+    "tile": 0.6,
+    "margin": 9.0,
+    "litter": 220,
+    "litterModels": [
+      "Petal_1",
+      "Pebble_Round_1",
+      "Clover_2",
+      "Petal_3",
+      "Pebble_Round_2",
+      "Fern_1",
+      "Mushroom_Common",
+      "Petal_2"
+    ],
+    "litterMin": 0.12,
+    "litterMax": 0.3,
+    "clear": 0.35,
+    "seed": 7
+  },
+  "monkeyFloor": {
+    "tile": 5.0,
+    "margin": 70.0,
+    "litter": 160,
+    "litterModels": [
+      "Rock_Medium_2",
+      "Fern_1",
+      "Bush_Common",
+      "Mushroom_Laetiporus",
+      "Pebble_Round_3",
+      "Plant_7_Big"
+    ],
+    "litterMin": 0.8,
+    "litterMax": 2.2,
+    "clear": 3.5,
+    "seed": 9
+  },
+  "moteCount": 40,
+  "moteSize": 0.05,
+  "moteGlow": 2.5,
+  "moteDrift": 0.15
+}

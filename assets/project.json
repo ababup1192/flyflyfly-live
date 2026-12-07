@@ -1,0 +1,359 @@
+{
+  "version": 1,
+  "title": "Sky Glide",
+  "designWidth": 720,
+  "designHeight": 1280,
+  "windowWidth": 540,
+  "windowHeight": 960,
+  "windowScale": 1,
+  "clearColor": {
+    "r": 0.066667,
+    "g": 0.066667,
+    "b": 0.101961
+  },
+  "maxDeltaTime": 0.05,
+  "textures": [],
+  "// glyphs": "起動時に焼く字。auto=出た字から順に焼く / used=ソースとアセットにある字を先に焼く / all=フォントの全字",
+  "glyphs": "auto",
+  "fonts": [
+    {
+      "name": "default",
+      "path": "assets/Xolonium-Regular.ttf",
+      "fontSize": 60.0
+    }
+  ],
+  "sounds": [
+    {
+      "name": "s1_birds_far",
+      "path": "assets/audio/s1_birds_far.wav",
+      "looping": true
+    },
+    {
+      "name": "s1_breeze",
+      "path": "assets/audio/s1_breeze.wav",
+      "looping": true
+    },
+    {
+      "name": "s1_insects",
+      "path": "assets/audio/s1_insects.wav",
+      "looping": true
+    },
+    {
+      "name": "s1_stream",
+      "path": "assets/audio/s1_stream.wav",
+      "looping": true
+    },
+    {
+      "name": "s2_branch_creak_1",
+      "path": "assets/audio/s2_branch_creak_1.wav",
+      "looping": false
+    },
+    {
+      "name": "s2_branch_creak_2",
+      "path": "assets/audio/s2_branch_creak_2.wav",
+      "looping": false
+    },
+    {
+      "name": "s2_canopy_wind",
+      "path": "assets/audio/s2_canopy_wind.wav",
+      "looping": true
+    },
+    {
+      "name": "s2_forest_birds",
+      "path": "assets/audio/s2_forest_birds.wav",
+      "looping": true
+    },
+    {
+      "name": "s2_monkey_far_1",
+      "path": "assets/audio/s2_monkey_far_1.wav",
+      "looping": false
+    },
+    {
+      "name": "s2_monkey_far_2",
+      "path": "assets/audio/s2_monkey_far_2.wav",
+      "looping": false
+    },
+    {
+      "name": "s2_river_far",
+      "path": "assets/audio/s2_river_far.wav",
+      "looping": true
+    },
+    {
+      "name": "s3_cloud_puff",
+      "path": "assets/audio/s3_cloud_puff.wav",
+      "looping": false
+    },
+    {
+      "name": "s3_high_wind",
+      "path": "assets/audio/s3_high_wind.wav",
+      "looping": true
+    },
+    {
+      "name": "s3_raptor_call_1",
+      "path": "assets/audio/s3_raptor_call_1.wav",
+      "looping": false
+    },
+    {
+      "name": "s3_raptor_call_2",
+      "path": "assets/audio/s3_raptor_call_2.wav",
+      "looping": false
+    },
+    {
+      "name": "s3_rock_whoosh_1",
+      "path": "assets/audio/s3_rock_whoosh_1.wav",
+      "looping": false
+    },
+    {
+      "name": "s3_rock_whoosh_2",
+      "path": "assets/audio/s3_rock_whoosh_2.wav",
+      "looping": false
+    },
+    {
+      "name": "s3_wind_boost",
+      "path": "assets/audio/s3_wind_boost.wav",
+      "looping": true
+    },
+    {
+      "name": "s3_wind_glide",
+      "path": "assets/audio/s3_wind_glide.wav",
+      "looping": true
+    },
+    {
+      "name": "s4_mothership_hum",
+      "path": "assets/audio/s4_mothership_hum.wav",
+      "looping": true
+    },
+    {
+      "name": "s4_space_drone",
+      "path": "assets/audio/s4_space_drone.wav",
+      "looping": true
+    },
+    {
+      "name": "tr_ascend",
+      "path": "assets/audio/tr_ascend.wav",
+      "looping": false
+    },
+    {
+      "name": "fx_rewind_start",
+      "path": "assets/audio/fx_rewind_start.wav",
+      "looping": false
+    },
+    {
+      "name": "fx_rewind_loop",
+      "path": "assets/audio/fx_rewind_loop.wav",
+      "looping": true
+    },
+    {
+      "name": "fx_rewind_play",
+      "path": "assets/audio/fx_rewind_play.wav",
+      "looping": false
+    },
+    {
+      "name": "s3_boost",
+      "path": "assets/audio/s3_boost.wav",
+      "looping": false
+    },
+    {
+      "name": "s3_bump",
+      "path": "assets/audio/s3_bump.wav",
+      "looping": false
+    },
+    {
+      "name": "s3_flap",
+      "path": "assets/audio/s3_flap.wav",
+      "looping": false
+    },
+    {
+      "name": "s3_gate_1",
+      "path": "assets/audio/s3_gate_1.wav",
+      "looping": false
+    },
+    {
+      "name": "s3_gate_2",
+      "path": "assets/audio/s3_gate_2.wav",
+      "looping": false
+    },
+    {
+      "name": "s4_boost",
+      "path": "assets/audio/s4_boost.wav",
+      "looping": false
+    },
+    {
+      "name": "s4_bump",
+      "path": "assets/audio/s4_bump.wav",
+      "looping": false
+    },
+    {
+      "name": "s4_dodge",
+      "path": "assets/audio/s4_dodge.wav",
+      "looping": false
+    },
+    {
+      "name": "s4_finale",
+      "path": "assets/audio/s4_finale.wav",
+      "looping": false
+    },
+    {
+      "name": "s4_near_miss",
+      "path": "assets/audio/s4_near_miss.wav",
+      "looping": false
+    }
+  ],
+  "// shots": "render の場面の名前（source of truth は Shots.names。ここは bin/fge render の使い方に出す写し）。場面を足したら Shots.names と一緒にここも足す",
+  "shots": [
+    "00_title",
+    "00b_credits",
+    "01_bug_walk",
+    "02_bug_spiral",
+    "02b_bug_high",
+    "03_monkey_run",
+    "04_monkey_swing_back",
+    "04b_monkey_swing_front",
+    "04c_monkey_high",
+    "05_sky_layer",
+    "06_sky_gap",
+    "07_sky_arch",
+    "08_sky_ring",
+    "09_sky_clouds",
+    "10_sky_mountains",
+    "20_space_fuse",
+    "21_space_climb",
+    "22_space_shoot",
+    "23_space_grab",
+    "24_space_beam",
+    "25_space_ram",
+    "26_space_dodge",
+    "27_space_belly",
+    "28_space_finale"
+  ],
+  "// prebuild": "bin/fge の run・render の前に、deps のどれかが out より新しければ entry を流して作り直す物",
+  "// tasks": "ゲーム固有の作業（bin/fge task <名前> [K=V…]・Makefile に別名があれば make <名前> も）。entry はヘッドレスの入口・cmd はコマンドの並び・env は K=V の既定",
+  "tasks": {},
+  "// precommit": "pre-commit で流す物の名前（tasks の名前か engine の検査の名前）",
+  "precommit": [
+    "lint-flixlint"
+  ],
+  "editor": {
+    "resources": [
+      {
+        "id": "flight",
+        "pattern": "assets/flight.kind.json",
+        "title": "段 3 の飛び方とカメラ（羽ばたき・加速・画角）",
+        "schema": "assets/flight.schema.json",
+        "role": "tuning"
+      },
+      {
+        "id": "field",
+        "pattern": "assets/field.kind.json",
+        "title": "段 1・2 のフィールド（虫と猿の足場・手触り）",
+        "schema": "assets/field.schema.json",
+        "role": "tuning"
+      },
+      {
+        "id": "course",
+        "pattern": "assets/course.kind.json",
+        "title": "段 3 の空の並び（雲・峰・アーチ・浮島・山）",
+        "schema": "assets/course.schema.json",
+        "role": "tuning"
+      },
+      {
+        "id": "look",
+        "pattern": "assets/look.kind.json",
+        "title": "空・光・霞・色・ブルーム",
+        "schema": "assets/look.schema.json",
+        "role": "material"
+      },
+      {
+        "id": "scenes",
+        "pattern": "assets/*.scenes.json",
+        "title": "場面の説明（ギャラリーに出る題と一言）",
+        "schema": "assets/scenes.schema.json",
+        "role": "tuning"
+      },
+      {
+        "id": "project",
+        "pattern": "project.json",
+        "schema": "project.schema.json",
+        "title": "ゲームの題・画面",
+        "role": "tuning"
+      },
+      {
+        "id": "sound",
+        "pattern": "assets/sound.kind.json",
+        "title": "環境音（段ごとのループの音量・つなぎの秒・ときどき鳴る音の間）",
+        "schema": "assets/sound.schema.json",
+        "role": "tuning"
+      },
+      {
+        "id": "rewind",
+        "pattern": "assets/rewind.kind.json",
+        "title": "失敗した時の巻き戻し（秒・速さ・ノイズ・音の名前）",
+        "schema": "assets/rewind.schema.json",
+        "role": "tuning"
+      },
+      {
+        "id": "title",
+        "pattern": "assets/title.kind.json",
+        "title": "タイトル画面（カメラの回り方・ロゴ・押せの合図・隅のアイコン）",
+        "schema": "assets/title.schema.json",
+        "role": "tuning"
+      },
+      {
+        "id": "credits",
+        "pattern": "assets/credits.kind.json",
+        "title": "クレジット（役目と名前・英語）",
+        "schema": "assets/credits.schema.json",
+        "role": "content"
+      },
+      {
+        "id": "space",
+        "pattern": "assets/space.kind.json",
+        "title": "段 4 の宇宙（区間の並び・ramp・コアと道・光らせる色・背景のフィルタ）",
+        "role": "tuning",
+        "schema": "assets/space.schema.json"
+      },
+      {
+        "id": "backdrop",
+        "pattern": "assets/backdrop.kind.json",
+        "title": "段 1・2 のジャングルの遠景（霧の森の絵の球・木の影の層・花粉）",
+        "role": "material",
+        "schema": "assets/backdrop.schema.json"
+      },
+      {
+        "id": "dress",
+        "pattern": "assets/dress.kind.json",
+        "title": "段 2〜4 の小物（ツタ・苔・ラン・遠くの枝・落ち葉・鳥の群れ・綿毛・風の筋・宇宙のちり・星）",
+        "role": "material",
+        "schema": "assets/dress.schema.json"
+      }
+    ]
+  },
+  "gltf": {
+    "vertexColors": true
+  },
+  "// web": "ブラウザ版: 段 1 の環境音のループ（届いたら鳴る）と段 2〜4 の glb・絵・音は押して始める前後に取る（StageAssets.filesOf の段の順）。段 1 の glb・絵と巻き戻しの音は起動時に取る",
+  "web": {
+    "deferred": [
+      "assets/audio/s1_*.wav",
+      "assets/models/monkey.glb",
+      "assets/models/nature_monkey.glb",
+      "assets/models/course_monkey.glb",
+      "assets/audio/tr_ascend.wav",
+      "assets/audio/s2_*.wav",
+      "assets/models/bird.glb",
+      "assets/models/course_sky.glb",
+      "assets/audio/s3_*.wav",
+      "assets/models/fighter.glb",
+      "assets/models/space.glb",
+      "assets/space/*.jpg",
+      "assets/audio/s4_*.wav"
+    ],
+    "startupBudget": {
+      "seconds": 18,
+      "why": "PC のブラウザで遊ぶ前提のゲームジャム作品。起動で取る量の大半は 3D の wasm（1.8 MB）で、4G でも 17 秒前後",
+      "startKeys": [
+        "Enter"
+      ]
+    }
+  }
+}

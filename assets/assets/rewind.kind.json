@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "note": "失敗した時の巻き戻し。ノイズが走って止まる（noiseSec）→ ◀◀ で記録を speed 倍で逆にたどる（backMinSec〜backMaxSec）→ ▶ でノイズが引く（playSec）。記録は keepSec 秒。ノイズの絵の強さ（backNoise・走査線の本数・色ずれ・揺れ・砂嵐の粒）と、鳴らす音（ノイズの一発 noiseSound・◀◀ の間のループ loopSound（音量・速さ・止める時に下げる秒）・▶ の一発 playSound。\"\" なら鳴らさない）。",
+  "noiseSec": 0.4,
+  "backMinSec": 0.6,
+  "backMaxSec": 1.4,
+  "speed": 3.0,
+  "playSec": 0.45,
+  "keepSec": 6.0,
+  "backNoise": 0.5,
+  "scanlines": 90,
+  "shiftPx": 10.0,
+  "shakePx": 8.0,
+  "snow": 240,
+  "noiseSound": "fx_rewind_start",
+  "playSound": "fx_rewind_play",
+  "loopSound": "fx_rewind_loop",
+  "loopVolume": 0.85,
+  "loopPitch": 1.15,
+  "loopFadeSec": 0.06
+}

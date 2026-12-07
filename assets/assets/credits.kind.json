@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "note": "クレジットの一覧（英語）。タイトルの ★ から開く画面と、後で宇宙の段のエンディングで流す。rows = 役目 role と名前 names（1 行ずつ）。音の出所の詳細は slapjam3_art/audio/ambient/README.md と audio/fx/README.md・動きの音は audio/make_action_sfx.py（名前ごとの Mixkit の id）。",
+  "title": "Fly! Fly! Fly!",
+  "rows": [
+    {
+      "role": "Engine",
+      "names": [
+        "Flix Game Engine",
+        "Flix"
+      ]
+    },
+    {
+      "role": "Code",
+      "names": [
+        "Claude (Anthropic)"
+      ]
+    },
+    {
+      "role": "3D models",
+      "names": [
+        "Blender, built with Gemini / Antigravity"
+      ]
+    },
+    {
+      "role": "Concept art & backdrops",
+      "names": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "role": "Sky backdrop",
+      "names": [
+        "Kenney (CC0)"
+      ]
+    },
+    {
+      "role": "Ambient sounds",
+      "names": [
+        "Joseph SARDIN / BigSoundBank.com (CC0)",
+        "freesound.org: ikbenraar, itsmrjack, craigsmith,",
+        "felix.blume, flumpytripod, jemburyturner (CC0)",
+        "Lumina SFX"
+      ]
+    },
+    {
+      "role": "Rewind sounds",
+      "names": [
+        "freesound.org: TRP, Qvantor, telescapes (CC0)",
+        "Mixkit (Mixkit Sound Effects Free License)"
+      ]
+    },
+    {
+      "role": "Action sounds",
+      "names": [
+        "Mixkit (Mixkit Sound Effects Free License)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "version": 2,
+  "note": "環境音。段ごとに土台と重ねるループ（beds・fadeBy は段の頭からその高さ m まで登ると 0）と、ときどき鳴る音（calls・everyMin〜everyMax 秒おき）。段の替わり目は crossfadeSec 秒で入れ替え、tr_ascend を鳴らす。段 3 の風は windGlide と windBoost を加速の量で等パワーで混ぜる。段 4 は hum を母艦の近さ（humNear〜humFar m）で大きくする。音量は 0〜1。 動きの一発と溜め・滑空の続く音（Mixkit の素材を切りそろえた物）の音量はバスごとに jumpVolume〜spaceActVolume。着地の材質は landMaterial（足場の種類の名前 → leaf・petal・bark・cap・soil。表に無い種類は soil）。",
+  "crossfadeSec": 3.0,
+  "windGlide": "s3_wind_glide",
+  "windBoost": "s3_wind_boost",
+  "windVolume": 0.8,
+  "hum": "s4_mothership_hum",
+  "humVolume": 0.9,
+  "humNear": 90.0,
+  "humFar": 420.0,
+  "callVolume": 0.7,
+  "creakVolume": 0.8,
+  "puffVolume": 0.45,
+  "whooshVolume": 0.9,
+  "ascendVolume": 0.9,
+  "jumpVolume": 0.7,
+  "landVolume": 0.6,
+  "flapVolume": 0.55,
+  "chargeVolume": 0.45,
+  "glideVolume": 0.5,
+  "chainVolume": 0.75,
+  "grabVolume": 0.7,
+  "failVolume": 0.7,
+  "skyActVolume": 0.7,
+  "spaceActVolume": 0.75,
+  "landMaterial": {
+    "Leaf": {
+      "material": "leaf"
+    },
+    "Branch": {
+      "material": "bark"
+    },
+    "Pebble": {
+      "material": "soil"
+    },
+    "Mushroom": {
+      "material": "cap"
+    },
+    "Stump": {
+      "material": "bark"
+    },
+    "Flower": {
+      "material": "petal"
+    },
+    "Log": {
+      "material": "bark"
+    },
+    "Treetop": {
+      "material": "bark"
+    }
+  },
+  "bug": {
+    "beds": [
+      {
+        "name": "s1_insects",
+        "volume": 0.8,
+        "fadeBy": 0.0
+      },
+      {
+        "name": "s1_breeze",
+        "volume": 0.6,
+        "fadeBy": 0.0
+      },
+      {
+        "name": "s1_stream",
+        "volume": 0.6,
+        "fadeBy": 2.5
+      },
+      {
+        "name": "s1_birds_far",
+        "volume": 0.5,
+        "fadeBy": 0.0
+      }
+    ],
+    "calls": {
+      "names": [],
+      "everyMin": 10.0,
+      "everyMax": 20.0
+    }
+  },
+  "monkey": {
+    "beds": [
+      {
+        "name": "s2_forest_birds",
+        "volume": 0.8,
+        "fadeBy": 0.0
+      },
+      {
+        "name": "s2_canopy_wind",
+        "volume": 0.6,
+        "fadeBy": 0.0
+      },
+      {
+        "name": "s2_river_far",
+        "volume": 0.6,
+        "fadeBy": 30.0
+      }
+    ],
+    "calls": {
+      "names": [
+        "s2_monkey_far_1",
+        "s2_branch_creak_1",
+        "s2_monkey_far_2",
+        "s2_branch_creak_2"
+      ],
+      "everyMin": 8.0,
+      "everyMax": 20.0
+    }
+  },
+  "sky": {
+    "beds": [
+      {
+        "name": "s3_high_wind",
+        "volume": 0.6,
+        "fadeBy": 0.0
+      }
+    ],
+    "calls": {
+      "names": [
+        "s3_raptor_call_1",
+        "s3_raptor_call_2"
+      ],
+      "everyMin": 10.0,
+      "everyMax": 22.0
+    }
+  },
+  "space": {
+    "beds": [
+      {
+        "name": "s4_space_drone",
+        "volume": 0.85,
+        "fadeBy": 0.0
+      }
+    ],
+    "calls": {
+      "names": [],
+      "everyMin": 10.0,
+      "everyMax": 20.0
+    }
+  }
+}
