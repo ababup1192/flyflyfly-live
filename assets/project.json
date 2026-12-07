@@ -164,16 +164,6 @@
       "looping": false
     },
     {
-      "name": "s3_gate_1",
-      "path": "assets/audio/s3_gate_1.wav",
-      "looping": false
-    },
-    {
-      "name": "s3_gate_2",
-      "path": "assets/audio/s3_gate_2.wav",
-      "looping": false
-    },
-    {
       "name": "s4_boost",
       "path": "assets/audio/s4_boost.wav",
       "looping": false
@@ -196,6 +186,301 @@
     {
       "name": "s4_near_miss",
       "path": "assets/audio/s4_near_miss.wav",
+      "looping": false
+    },
+    {
+      "name": "s4_shot",
+      "path": "assets/audio/s4_shot.wav",
+      "looping": false
+    },
+    {
+      "name": "s4_enemy_fire",
+      "path": "assets/audio/s4_enemy_fire.wav",
+      "looping": false
+    },
+    {
+      "name": "s4_boss_charge",
+      "path": "assets/audio/s4_boss_charge.wav",
+      "looping": false
+    },
+    {
+      "name": "s4_rock_smash",
+      "path": "assets/audio/s4_rock_smash.wav",
+      "looping": false
+    },
+    {
+      "name": "s4_rock_smash_big",
+      "path": "assets/audio/s4_rock_smash_big.wav",
+      "looping": false
+    },
+    {
+      "name": "s4_grab",
+      "path": "assets/audio/s4_grab.wav",
+      "looping": false
+    },
+    {
+      "name": "s4_throw",
+      "path": "assets/audio/s4_throw.wav",
+      "looping": false
+    },
+    {
+      "name": "s4_armor_off",
+      "path": "assets/audio/s4_armor_off.wav",
+      "looping": false
+    },
+    {
+      "name": "s4_beam",
+      "path": "assets/audio/s4_beam.wav",
+      "looping": false
+    },
+    {
+      "name": "s4_fizzle",
+      "path": "assets/audio/s4_fizzle.wav",
+      "looping": false
+    },
+    {
+      "name": "s4_core_break",
+      "path": "assets/audio/s4_core_break.wav",
+      "looping": false
+    },
+    {
+      "name": "s4_boss_roar",
+      "path": "assets/audio/s4_boss_roar.wav",
+      "looping": false
+    },
+    {
+      "name": "s4_rock_near",
+      "path": "assets/audio/s4_rock_near.wav",
+      "looping": true
+    },
+    {
+      "name": "s4_enemy_near",
+      "path": "assets/audio/s4_enemy_near.wav",
+      "looping": true
+    },
+    {
+      "name": "s4_boss_bgm",
+      "path": "assets/audio/s4_boss_bgm.wav",
+      "looping": true
+    },
+    {
+      "name": "s4_big_boom",
+      "path": "assets/audio/s4_big_boom.wav",
+      "looping": false
+    },
+    {
+      "name": "s4_chain_blast_1",
+      "path": "assets/audio/s4_chain_blast_1.wav",
+      "looping": false
+    },
+    {
+      "name": "s4_chain_blast_2",
+      "path": "assets/audio/s4_chain_blast_2.wav",
+      "looping": false
+    },
+    {
+      "name": "s1_chain_finale",
+      "path": "assets/audio/s1_chain_finale.wav",
+      "looping": false
+    },
+    {
+      "name": "s1_charge_loop",
+      "path": "assets/audio/s1_charge_loop.wav",
+      "looping": true
+    },
+    {
+      "name": "s1_fall",
+      "path": "assets/audio/s1_fall.wav",
+      "looping": false
+    },
+    {
+      "name": "s1_flap",
+      "path": "assets/audio/s1_flap.wav",
+      "looping": false
+    },
+    {
+      "name": "s1_glide_loop",
+      "path": "assets/audio/s1_glide_loop.wav",
+      "looping": true
+    },
+    {
+      "name": "s1_jump",
+      "path": "assets/audio/s1_jump.wav",
+      "looping": false
+    },
+    {
+      "name": "s1_jump_over",
+      "path": "assets/audio/s1_jump_over.wav",
+      "looping": false
+    },
+    {
+      "name": "s1_jump_perfect",
+      "path": "assets/audio/s1_jump_perfect.wav",
+      "looping": false
+    },
+    {
+      "name": "s1_land_bark_1",
+      "path": "assets/audio/s1_land_bark_1.wav",
+      "looping": false
+    },
+    {
+      "name": "s1_land_bark_2",
+      "path": "assets/audio/s1_land_bark_2.wav",
+      "looping": false
+    },
+    {
+      "name": "s1_land_bark_3",
+      "path": "assets/audio/s1_land_bark_3.wav",
+      "looping": false
+    },
+    {
+      "name": "s1_land_cap_1",
+      "path": "assets/audio/s1_land_cap_1.wav",
+      "looping": false
+    },
+    {
+      "name": "s1_land_cap_2",
+      "path": "assets/audio/s1_land_cap_2.wav",
+      "looping": false
+    },
+    {
+      "name": "s1_land_cap_3",
+      "path": "assets/audio/s1_land_cap_3.wav",
+      "looping": false
+    },
+    {
+      "name": "s1_land_leaf_1",
+      "path": "assets/audio/s1_land_leaf_1.wav",
+      "looping": false
+    },
+    {
+      "name": "s1_land_leaf_2",
+      "path": "assets/audio/s1_land_leaf_2.wav",
+      "looping": false
+    },
+    {
+      "name": "s1_land_leaf_3",
+      "path": "assets/audio/s1_land_leaf_3.wav",
+      "looping": false
+    },
+    {
+      "name": "s1_land_petal_1",
+      "path": "assets/audio/s1_land_petal_1.wav",
+      "looping": false
+    },
+    {
+      "name": "s1_land_petal_2",
+      "path": "assets/audio/s1_land_petal_2.wav",
+      "looping": false
+    },
+    {
+      "name": "s1_land_petal_3",
+      "path": "assets/audio/s1_land_petal_3.wav",
+      "looping": false
+    },
+    {
+      "name": "s1_land_soil_1",
+      "path": "assets/audio/s1_land_soil_1.wav",
+      "looping": false
+    },
+    {
+      "name": "s1_land_soil_2",
+      "path": "assets/audio/s1_land_soil_2.wav",
+      "looping": false
+    },
+    {
+      "name": "s1_land_soil_3",
+      "path": "assets/audio/s1_land_soil_3.wav",
+      "looping": false
+    },
+    {
+      "name": "s1_window",
+      "path": "assets/audio/s1_window.wav",
+      "looping": false
+    },
+    {
+      "name": "s2_chain_finale",
+      "path": "assets/audio/s2_chain_finale.wav",
+      "looping": false
+    },
+    {
+      "name": "s2_charge_loop",
+      "path": "assets/audio/s2_charge_loop.wav",
+      "looping": true
+    },
+    {
+      "name": "s2_fall",
+      "path": "assets/audio/s2_fall.wav",
+      "looping": false
+    },
+    {
+      "name": "s2_grab",
+      "path": "assets/audio/s2_grab.wav",
+      "looping": false
+    },
+    {
+      "name": "s2_jump",
+      "path": "assets/audio/s2_jump.wav",
+      "looping": false
+    },
+    {
+      "name": "s2_jump_over",
+      "path": "assets/audio/s2_jump_over.wav",
+      "looping": false
+    },
+    {
+      "name": "s2_jump_perfect",
+      "path": "assets/audio/s2_jump_perfect.wav",
+      "looping": false
+    },
+    {
+      "name": "s2_land_bark_1",
+      "path": "assets/audio/s2_land_bark_1.wav",
+      "looping": false
+    },
+    {
+      "name": "s2_land_bark_2",
+      "path": "assets/audio/s2_land_bark_2.wav",
+      "looping": false
+    },
+    {
+      "name": "s2_land_bark_3",
+      "path": "assets/audio/s2_land_bark_3.wav",
+      "looping": false
+    },
+    {
+      "name": "s2_release",
+      "path": "assets/audio/s2_release.wav",
+      "looping": false
+    },
+    {
+      "name": "judge_great_1",
+      "path": "assets/audio/judge_great_1.wav",
+      "looping": false
+    },
+    {
+      "name": "judge_great_2",
+      "path": "assets/audio/judge_great_2.wav",
+      "looping": false
+    },
+    {
+      "name": "judge_great_3",
+      "path": "assets/audio/judge_great_3.wav",
+      "looping": false
+    },
+    {
+      "name": "judge_good",
+      "path": "assets/audio/judge_good.wav",
+      "looping": false
+    },
+    {
+      "name": "judge_safe",
+      "path": "assets/audio/judge_safe.wav",
+      "looping": false
+    },
+    {
+      "name": "judge_miss",
+      "path": "assets/audio/judge_miss.wav",
       "looping": false
     }
   ],
@@ -245,8 +530,22 @@
       {
         "id": "field",
         "pattern": "assets/field.kind.json",
-        "title": "段 1・2 のフィールド（虫と猿の足場・手触り）",
+        "title": "段 1・2 のフィールド（虫と猿の道・地形の拍の並び・窓の難しさ）",
         "schema": "assets/field.schema.json",
+        "role": "tuning"
+      },
+      {
+        "id": "hop_bug",
+        "pattern": "assets/hop_bug.kind.json",
+        "title": "段 1 の虫の手触り（歩く・溜め・跳ぶ・体とカメラ）",
+        "schema": "assets/hop_bug.schema.json",
+        "role": "tuning"
+      },
+      {
+        "id": "hop_monkey",
+        "pattern": "assets/hop_monkey.kind.json",
+        "title": "段 2 の猿の手触り（歩く・溜め・跳ぶ・尻尾の振り子・体とカメラ）",
+        "schema": "assets/hop_monkey.schema.json",
         "role": "tuning"
       },
       {
@@ -334,7 +633,15 @@
   "// web": "ブラウザ版: 段 1 の環境音のループ（届いたら鳴る）と段 2〜4 の glb・絵・音は押して始める前後に取る（StageAssets.filesOf の段の順）。段 1 の glb・絵と巻き戻しの音は起動時に取る",
   "web": {
     "deferred": [
-      "assets/audio/s1_*.wav",
+      "assets/fx/*.png",
+      "assets/audio/fx_rewind_*.wav",
+      "assets/audio/s1_birds_far.wav",
+      "assets/audio/s1_breeze.wav",
+      "assets/audio/s1_insects.wav",
+      "assets/audio/s1_stream.wav",
+      "assets/audio/s1_*_loop.wav",
+      "assets/audio/s1_land_*_2.wav",
+      "assets/audio/s1_land_*_3.wav",
       "assets/models/monkey.glb",
       "assets/models/nature_monkey.glb",
       "assets/models/course_monkey.glb",
@@ -342,15 +649,23 @@
       "assets/audio/s2_*.wav",
       "assets/models/bird.glb",
       "assets/models/course_sky.glb",
+      "assets/sky/*.png",
       "assets/audio/s3_*.wav",
       "assets/models/fighter.glb",
       "assets/models/space.glb",
       "assets/space/*.jpg",
-      "assets/audio/s4_*.wav"
+      "assets/audio/s4_*.wav",
+      "assets/audio/s1_chain_finale.wav",
+      "assets/audio/s1_fall.wav",
+      "assets/audio/s1_jump_over.wav",
+      "assets/audio/judge_*.wav"
     ],
+    "compress": {
+      "audioBitrateKbps": 32
+    },
     "startupBudget": {
-      "seconds": 18,
-      "why": "PC のブラウザで遊ぶ前提のゲームジャム作品。起動で取る量の大半は 3D の wasm（1.8 MB）で、4G でも 17 秒前後",
+      "seconds": 18.0,
+      "why": "判定の字と掴み所の表示で wasm が増えた分に加え、締切前に段 4 の輪と音を入れた分。人が 18 秒まで待てると言った（2026-11-30）。残りの起動の素材は押した直後に鳴る跳びの音で、後回しにすると最初の数十秒が無音になる",
       "startKeys": [
         "Enter"
       ]

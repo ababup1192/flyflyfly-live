@@ -1,10 +1,14 @@
 {
   "version": 1,
-  "note": "段 4（宇宙）の母艦との戦い。loop の区間の並び（shoot・grab・beam・ram・dodge）を cores の数だけ回す。区間ごとの数値（窓・ゆるさ・秒）と ramp（1 巡ごとに隕石と敵の弾を増やす・速める）を替えると手触りが替わる。cores の path は母艦の glb の座標の道の制御点。glow は光らせる部品の名前の頭と色。sky は背景の絵のフィルタの強さ。",
+  "note": "段 4（宇宙）の母艦との戦い。loop の区間の並び（shoot = 迫る隕石を撃つ・grab = 破片を掴んで投げる・beam = コアへビーム・ram = コアへ突進・dodge = 敵の弾を避ける）を cores の数だけ回す。押すのは段 1・2 と同じ縮む輪が重なった瞬間のタップ 1 つ。ring は拍の間・輪の大きさと出る秒・判定の幅と見えない甘さ・画面の大きさ。ramp で 1 巡ごとに隕石と敵の弾を増やす・速める。cores の path は母艦の glb の座標の道の制御点。glow は光らせる部品の名前の頭と色。sky は背景の絵のフィルタの強さ。",
   "intro": {
-    "fuseSec": 1.6,
-    "climbSec": 3.0,
-    "path": [[0, -420, 760], [0, -240, 640], [10, -60, 470]]
+    "riseSec": 3.6,
+    "glowSec": 1.2,
+    "swapSec": 0.8,
+    "unwindSec": 0.8,
+    "approachSec": 2.6,
+    "path": [[0, -1000, 900], [0, -950, 830], [0, -760, 790], [0, -480, 770], [0, -240, 640], [10, -60, 470]],
+    "bossFrom": [0, 260, -2300]
   },
   "loop": [
     { "kind": "shoot", "sec": 2.7 },
@@ -14,11 +18,14 @@
     { "kind": "dodge", "sec": 2.0 }
   ],
   "pace": { "holdAt": 0.82, "crawl": 0.12 },
-  "shoot": { "rocks": 3, "every": 0.55, "travel": 1.6, "ahead": 95.0, "spread": 7.0, "hp": 2, "sizeMin": 0.6, "sizeMax": 1.0, "shotSpeed": 260.0, "tapGap": 0.07 },
-  "grab": { "driftSec": 0.7, "windowSec": 1.3, "reach": 16.0, "throwSec": 0.75, "arc": 14.0, "retrySec": 0.6 },
-  "beam": { "lo": 0.55, "hi": 1.05, "over": 1.7, "slack": 0.12, "shift": 0.08, "beamSec": 0.55, "fizzleSec": 0.35 },
-  "ram": { "holdMin": 0.22, "dashSec": 0.75, "standoff": 4.0 },
-  "dodge": { "waves": 2, "every": 0.75, "flightSec": 1.25, "warnSec": 0.7, "rollSec": 0.55, "early": 0.45, "late": 0.18, "missileEvery": 2 },
+  "ring": { "beatSec": 0.8, "approachSec": 0.7, "ringLead": 1.0, "ringStart": 2.4, "greatSec": 0.08, "goodSec": 0.16, "lateSec": 0.3, "missSec": 0.4,
+            "greatGrace": 0.03, "goodGrace": 0.06, "lateGrace": 0.04, "streakNeed": 3, "sizePx": 70.0, "distance": 6.0, "margin": 24.0,
+            "goodSparks": 14, "greatSparks": 28, "sparkSec": 0.6, "sparkSize": 0.12 },
+  "shoot": { "rocks": 3, "travel": 1.3, "ahead": 95.0, "spread": 7.0, "sizeMin": 0.6, "sizeMax": 1.0, "shotSec": 0.08 },
+  "grab": { "driftSec": 1.0, "throwDelay": 0.18, "throwSec": 0.75, "arc": 14.0 },
+  "beam": { "beamSec": 0.55 },
+  "ram": { "dashSec": 0.75, "standoff": 4.0 },
+  "dodge": { "waves": 2, "flightSec": 1.0, "warnSec": 0.6, "rollSec": 0.55, "missileEvery": 2 },
   "ramp": { "rocksPerLoop": 1, "enemySpeedPerLoop": 0.12, "wavesPerLoop": 0 },
   "hurt": { "hitSec": 0.45, "lossSec": 1.0, "slow": 0.35 },
   "cores": [
@@ -33,9 +40,11 @@
     { "core": "ship_core_4", "armor": "ship_armor_4", "turrets": ["ship_turret_6", "ship_turret_7"],
       "path": [[-40, 65, 110], [20, 92, 120], [55, 98, 40], [25, 92, 0], [8, 88, -25], [1, 84, -50], [-5, 78, -85]] }
   ],
-  "finale": { "sec": 7.0, "path": [[-40, 95, -170], [-80, 170, -380]], "lightFall": 1600.0 },
+  "finale": { "sec": 7.0, "path": [[-40, 95, -170], [-80, 170, -380]], "chainSec": 1.8, "blasts": 8, "blastSize": 24.0, "bigSize": 90.0, "shockSize": 420.0, "embers": 40,
+              "shake": 3.0, "shakeSec": 1.4, "hitStopSec": 0.3, "hitStopRate": 0.15 },
+  "ending": { "rollSec": 22.0, "fastRate": 4.0, "fadeSec": 1.5, "finText": "FIN", "finSec": 3.0, "backSec": 4.0 },
   "camera": {
-    "back": 17.0, "up": 5.5, "ahead": 40.0, "fov": 62.0, "springHz": 1.1, "damping": 0.9, "focus": 0.45, "clear": 8.0,
+    "back": 17.0, "up": 5.5, "ahead": 40.0, "fov": 62.0, "springHz": 1.1, "damping": 0.9, "focus": 0.45, "clear": 8.0, "rollTilt": 30.0,
     "hull": [
       { "center": [0, 10, -20], "radii": [46, 52, 150] },
       { "center": [0, 2, -20], "radii": [106, 12, 78] }

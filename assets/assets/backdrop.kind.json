@@ -11,44 +11,35 @@
   "fadeTo": 240.0,
   "bug": [
     {
-      "distance": 1.2,
+      "distance": 7.0,
       "count": 22,
-      "heightMin": 2.0,
-      "heightMax": 4.0,
-      "width": 0.5,
+      "heightMin": 6.0,
+      "heightMax": 10.0,
+      "width": 0.7,
       "models": [
-        "course:giant_stem",
-        "course:giant_stem",
-        "Plant_1_Big",
-        "Fern_1"
+        "course:giant_stem"
       ],
       "seed": 1
     },
     {
-      "distance": 3.5,
+      "distance": 11.0,
       "count": 30,
-      "heightMin": 3.0,
-      "heightMax": 6.0,
-      "width": 0.7,
+      "heightMin": 8.0,
+      "heightMax": 12.0,
+      "width": 0.9,
       "models": [
-        "course:giant_stem",
-        "course:giant_stem",
-        "Plant_1_Big",
-        "Fern_1"
+        "course:giant_stem"
       ],
       "seed": 2
     },
     {
-      "distance": 7.0,
+      "distance": 16.0,
       "count": 34,
-      "heightMin": 4.0,
-      "heightMax": 8.0,
-      "width": 0.9,
+      "heightMin": 9.0,
+      "heightMax": 14.0,
+      "width": 1.1,
       "models": [
-        "course:giant_stem",
-        "course:giant_stem",
-        "Plant_1_Big",
-        "Fern_1"
+        "course:giant_stem"
       ],
       "seed": 3
     }

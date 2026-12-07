@@ -13,7 +13,7 @@
   "orbitSpringHz": 0.6,
   "pulseY": 1060.0,
   "pulseHz": 0.9,
-  "iconSize": 64.0,
+  "iconSize": 44.0,
   "iconMargin": 28.0,
   "startFadeSec": 0.6
 }

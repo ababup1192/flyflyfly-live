@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "note": "クレジットの一覧（英語）。タイトルの ★ から開く画面と、後で宇宙の段のエンディングで流す。rows = 役目 role と名前 names（1 行ずつ）。音の出所の詳細は slapjam3_art/audio/ambient/README.md と audio/fx/README.md・動きの音は audio/make_action_sfx.py（名前ごとの Mixkit の id）。",
+  "note": "クレジットの一覧（英語）。タイトルの ★ から開く画面と、後で宇宙の段のエンディングで流す。rows = 役目 role と名前 names（1 行ずつ）。音の出所の詳細は slapjam3_art/audio/ambient/README.md と audio/fx/README.md・動きの音は audio/make_action_sfx.py と、段 4 の音はゲームの tools/make_space_sfx.py（名前ごとの Mixkit の id）・判定の音は tools/make_judge_sfx.py（Mixkit 270・600・216 と Pixabay の AWW SFX @MRSTOKES302・Pixabay Content License）。段 4 の曲は audio/vendor/opengameart/space_battle_bpm130.ogg（MintoDog・CC0・https://opengameart.org/content/space-battle）をモノラルの WAV に直した物。",
   "title": "Fly! Fly! Fly!",
   "rows": [
     {
@@ -53,7 +53,15 @@
     {
       "role": "Action sounds",
       "names": [
-        "Mixkit (Mixkit Sound Effects Free License)"
+        "Mixkit (Mixkit Sound Effects Free License)",
+        "Sound: Pixabay (MRSTOKES302)"
+      ]
+    },
+    {
+      "role": "Music",
+      "names": [
+        "\"Space Battle\" - MintoDog (CC0)",
+        "opengameart.org/content/space-battle"
       ]
     }
   ]

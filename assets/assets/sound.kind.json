@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "note": "環境音。段ごとに土台と重ねるループ（beds・fadeBy は段の頭からその高さ m まで登ると 0）と、ときどき鳴る音（calls・everyMin〜everyMax 秒おき）。段の替わり目は crossfadeSec 秒で入れ替え、tr_ascend を鳴らす。段 3 の風は windGlide と windBoost を加速の量で等パワーで混ぜる。段 4 は hum を母艦の近さ（humNear〜humFar m）で大きくする。音量は 0〜1。 動きの一発と溜め・滑空の続く音（Mixkit の素材を切りそろえた物）の音量はバスごとに jumpVolume〜spaceActVolume。着地の材質は landMaterial（足場の種類の名前 → leaf・petal・bark・cap・soil。表に無い種類は soil）。",
+  "note": "環境音。段ごとに土台と重ねるループ（beds・fadeBy は段の頭からその高さ m まで登ると 0）と、ときどき鳴る音（calls・everyMin〜everyMax 秒おき）。段の替わり目は crossfadeSec 秒で入れ替え、tr_ascend を鳴らす。段 3 の風は windGlide と windBoost を加速の量で等パワーで混ぜる。段 4 は hum を母艦の近さ（humNear〜humFar m）で大きくし、迫る隕石と敵の弾のループ（rockNear・enemyNear）を近さで nearVolume まで大きく・nearPitchLow から nearPitchHigh へ高くする。段 4 の土台の s4_boss_bgm はボス戦の曲（後ろでささやかに流す音量）。音量は 0〜1。 動きの一発と溜め・滑空の続く音（Mixkit の素材を切りそろえた物）の音量はバスごとに jumpVolume〜spaceActVolume。着地の材質は landMaterial（足場の種類の名前 → leaf・petal・bark・cap・soil。表に無い種類は soil）。",
   "crossfadeSec": 3.0,
   "windGlide": "s3_wind_glide",
   "windBoost": "s3_wind_boost",
@@ -9,21 +9,28 @@
   "humVolume": 0.9,
   "humNear": 90.0,
   "humFar": 420.0,
+  "music": "s4_boss_bgm",
+  "rockNear": "s4_rock_near",
+  "enemyNear": "s4_enemy_near",
+  "nearVolume": 0.8,
+  "nearPitchLow": 0.8,
+  "nearPitchHigh": 1.4,
   "callVolume": 0.7,
   "creakVolume": 0.8,
   "puffVolume": 0.45,
   "whooshVolume": 0.9,
   "ascendVolume": 0.9,
-  "jumpVolume": 0.7,
+  "jumpVolume": 0.55,
   "landVolume": 0.6,
   "flapVolume": 0.55,
   "chargeVolume": 0.45,
-  "glideVolume": 0.5,
+  "glideVolume": 0.35,
   "chainVolume": 0.75,
   "grabVolume": 0.7,
   "failVolume": 0.7,
   "skyActVolume": 0.7,
   "spaceActVolume": 0.75,
+  "judgeVolume": 0.9,
   "landMaterial": {
     "Leaf": {
       "material": "leaf"
@@ -130,6 +137,11 @@
       {
         "name": "s4_space_drone",
         "volume": 0.85,
+        "fadeBy": 0.0
+      },
+      {
+        "name": "s4_boss_bgm",
+        "volume": 0.11,
         "fadeBy": 0.0
       }
     ],
